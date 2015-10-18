@@ -1,6 +1,6 @@
 Objects are nice ways of creating small groups of related data. The help you model the real world just as it is. You can define a `Movie` in your program and treat it just as you would a table in the real world. Just like a real movie, it could have a `name`, how long it runs `runningTime` a list of actors/actresses as its `cast` and a `rating`. 
 
-```
+```java
 public class Movie {
    //These are field variables also known as
    //attributes of the class
@@ -17,13 +17,13 @@ public class Movie {
 
 You create Objects in your program by using `new` operator. 
 
-```
+```java
 Movie myFavoriteMovie = new Movie();
 ```
 
 now the variable `myFavoriteMovie ` is now available to use. The next step is to give our fields values. This is done using the `.` separator.
 
-```
+```java
 // Create a new Object
 Movie myFavoriteMovie = new Movie();
 
@@ -49,7 +49,7 @@ The output of this when run is `My favorite movie is Iron Man`.
 
 Objects can also have methods which describe their behavior. The methods can also be accessed using the `.` separator. 
 
-```
+```java
 public class Movie{
    //These are field variables also known as
    //attributes of the class
@@ -75,14 +75,14 @@ public class Movie{
 
 I can then use my `toString` method this way - 
 
-```
+```java
 String movieInformation = myMovieObject.toString();
 ```
 
 #Constructors
 Constructors are used to create objects from classes. When used they are followed by the `new` keyword when creating objects - for example `new Animal();`. They behave like methods in the sense that they can take in parameters such as when creating a scanner - `new Scanner(System.in);`. You specify constructors in your code this way - 
 
-```
+```java
 public class Animal {
    /**
    * Constructor - Notice that the name of the
@@ -108,7 +108,7 @@ public class Animal {
 
 Constructors contain code that is run whenever a new object is created. The code that is run depends on which constructor follows the `new` operator. For example - 
 
-```
+```java
 public class Cat {
 
    public Cat() {
@@ -128,7 +128,7 @@ public class Cat {
 
 Creating a new `Cat` using the no argument constructor results in the following output
 
-```
+```java
 code:
    Cat myCat = new Cat();
    
@@ -138,7 +138,7 @@ output:
 
 Creating a cat object using the second constructor in the class however results in this output
 
-```
+```java
 code:
    Cat myCat = new Cat(true);
    
