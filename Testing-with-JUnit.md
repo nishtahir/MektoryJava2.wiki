@@ -33,7 +33,7 @@ In order to run tests on your code, you start by creating a test case. You can d
 > *Right clicking* on your package or source folder -> *New* -> selecting *JUnit Test Case*
 
 ![Creating a JUnit test case
-](https://github.com/nishtahir/MektoryJava2/blob/gh-pages/assets/creating-test-case.png?raw=true)
+](https://github.com/nishtahir/MektoryJava2/blob/master/assets/creating-test-case.png?raw=true)
 
 Eclipse will then generate a test class for you. By convention[^n] this should be the name of your class followed by the word Test in camel casing format - for my `SampleMath` class i would have `SampleMathTest`. 
 
@@ -60,7 +60,7 @@ All tests in `JUnit 4` have to begin with the `@Test` annotation. It lets the te
 
 The JUnit test runner will open up and show you the results of the test. In my case, a red progress bar lets me know that my tests failed. 
 
-![Failed JUnit test](https://github.com/nishtahir/MektoryJava2/blob/gh-pages/assets/test-failed.jpg?raw=true)
+![Failed JUnit test](https://github.com/nishtahir/MektoryJava2/blob/master/assets/test-failed.jpg?raw=true)
 
 The bottom right corner gives a description of what kind of error caused the test to fail. In this case we have a `java.lang.AssertionError` with the message `Not yet implemented`. This is because of the template test is intended to fail when it gets to this line 
 
@@ -106,4 +106,4 @@ public void testAddNumbers() {
 
 If everything goes well, running the test again should give you a nice green progress bar indicating that your tests pass.
 
-![Test passes](https://github.com/nishtahir/MektoryJava2/blob/gh-pages/assets/test-passed.jpg?raw=true)
+![Test passes](https://github.com/nishtahir/MektoryJava2/blob/master/assets/test-passed.jpg?raw=true)
